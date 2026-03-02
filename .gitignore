@@ -1,0 +1,22 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Data and outputs
+data/raw/*.csv
+data/processed/*.csv
+models/*.pkl
+submissions/*.csv
+catboost_info/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
